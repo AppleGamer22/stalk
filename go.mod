@@ -3,7 +3,7 @@ module github.com/AppleGamer22/stalk
 go 1.26.0
 
 require (
-	github.com/charmbracelet/log v1.0.0
+	github.com/charmbracelet/log v1.0.1
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/spf13/cobra v1.10.2
 	golang.org/x/sys v0.50.0
